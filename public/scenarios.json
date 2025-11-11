@@ -1,0 +1,572 @@
+[
+  {
+    "id": "s1",
+    "title": "The Party Offer",
+    "text": "You're at a college party. A friend you trust approaches and offers you a pill, saying \"It'll help you relax and have more fun.\" The music is loud, everyone's laughing, but something feels off.",
+    "image": "/images/party.jpg",
+    "dynamicQuestions": [
+      {
+        "id": "q1_trust",
+        "prompt": "How well do you know this friend's judgment with substances?",
+        "type": "choice",
+        "options": [
+          "Very well - they're careful",
+          "Somewhat - they party a lot",
+          "Not well - I don't know their habits"
+        ]
+      },
+      {
+        "id": "q1_pressure",
+        "prompt": "How much pressure do you feel from the group around you?",
+        "type": "choice",
+        "options": [
+          "A lot - everyone seems to be doing it",
+          "Some - just this friend is pushing",
+          "None - I feel confident saying no"
+        ]
+      }
+    ],
+    "options": [
+      {
+        "id": "s1o1",
+        "text": "Take the pill to fit in",
+        "health": -8,
+        "legal": -9,
+        "social": 2,
+        "branchTags": ["peer-pressure", "risk-taking"],
+        "consequenceText": "You feel dizzy within minutes. Your judgment becomes impaired, and you overstay at the party. Later, you learn authorities were called—you narrowly avoid legal trouble, but the anxiety lingers for days."
+      },
+      {
+        "id": "s1o2",
+        "text": "Politely refuse and move away",
+        "health": 8,
+        "legal": 9,
+        "social": 3,
+        "branchTags": ["resilient", "boundary-setting"],
+        "consequenceText": "Your friend nods and lets it go. You enjoy the party on your own terms, chat with other friends, and leave early feeling good about your choices. Your friend later respects your stance."
+      },
+      {
+        "id": "s1o3",
+        "text": "Ask what the pill is before deciding",
+        "health": 5,
+        "legal": 6,
+        "social": 5,
+        "branchTags": ["curiosity", "cautious"],
+        "consequenceText": "Your friend admits it's something experimental they got online. The honesty helps you say no, but you wonder if they're okay. You plant a seed of concern and keep an eye on them."
+      }
+    ]
+  },
+  {
+    "id": "s2",
+    "title": "Exam Focus Pills",
+    "text": "Mid-semester crunch. You have three major exams in two weeks. A classmate mentions they're taking \"study pills\" to stay focused and asks if you want some. You're sleep-deprived and stressed.",
+    "image": "/images/exam.jpg",
+    "dynamicQuestions": [
+      {
+        "id": "q2_stress",
+        "prompt": "How stressed are you about your grades?",
+        "type": "choice",
+        "options": [
+          "Extremely - I'm falling behind",
+          "Moderately - pushing myself hard",
+          "A bit - I'm managing"
+        ]
+      },
+      {
+        "id": "q2_study",
+        "prompt": "Have your normal study methods been working?",
+        "type": "choice",
+        "options": [
+          "Yes, but I need more time",
+          "No, I'm struggling to focus",
+          "I haven't tried alternative approaches"
+        ]
+      }
+    ],
+    "options": [
+      {
+        "id": "s2o1",
+        "text": "Take the pills to boost focus",
+        "health": -7,
+        "legal": -8,
+        "social": 1,
+        "branchTags": ["risk-taking", "performance-pressure"],
+        "consequenceText": "You focus intensely for hours but crash hard after. Sleep becomes fragmented. Your heart races during exams. You ace one test but bomb another due to anxiety. You swear never again, but the temptation lingers."
+      },
+      {
+        "id": "s2o2",
+        "text": "Decline and adjust your study strategy",
+        "health": 7,
+        "legal": 8,
+        "social": 4,
+        "branchTags": ["resilient", "help-seeking"],
+        "consequenceText": "You visit your professor during office hours, form a study group, and prioritize sleep. Your exam scores improve gradually. It's slower than a quick fix, but you build real skills and confidence."
+      },
+      {
+        "id": "s2o3",
+        "text": "Talk to a counselor about stress management",
+        "health": 8,
+        "legal": 9,
+        "social": 5,
+        "branchTags": ["help-seeking", "wellness"],
+        "consequenceText": "The counselor teaches you breathing techniques and time management. You discover you're more capable than you thought. Exams still feel hard, but you handle the stress in healthy ways."
+      }
+    ]
+  },
+  {
+    "id": "s3",
+    "title": "Prescription Dilemma",
+    "text": "After a minor sports injury, your doctor prescribes painkillers. The pain eases after a week, but the pills still feel good—calm, warm, safe. You have refills remaining.",
+    "image": "/images/medicine.jpg",
+    "dynamicQuestions": [
+      {
+        "id": "q3_pain",
+        "prompt": "Is your injury still causing significant pain?",
+        "type": "choice",
+        "options": [
+          "Yes, a lot",
+          "Some discomfort",
+          "Almost none - I feel fine"
+        ]
+      },
+      {
+        "id": "q3_family",
+        "prompt": "Do you have family history of substance issues?",
+        "type": "choice",
+        "options": [
+          "Yes, I'm aware of it",
+          "Not that I know of",
+          "I'm not sure"
+        ]
+      }
+    ],
+    "options": [
+      {
+        "id": "s3o1",
+        "text": "Keep taking them because they feel good",
+        "health": -8,
+        "legal": -6,
+        "social": -5,
+        "branchTags": ["risk-taking", "avoidance"],
+        "consequenceText": "Within weeks, you need more to feel the same effect. You run out early and feel desperate. A friend's concern becomes an argument. You realize too late you've slid into dependence."
+      },
+      {
+        "id": "s3o2",
+        "text": "Stop taking them and flush unused pills",
+        "health": 8,
+        "legal": 9,
+        "social": 6,
+        "branchTags": ["resilient", "boundary-setting"],
+        "consequenceText": "The first few days are uncomfortable—withdrawal is mild but real. You tough it out, lean on friends, and recover fully. You feel proud knowing you caught it early."
+      },
+      {
+        "id": "s3o3",
+        "text": "Talk to your doctor about your concerns",
+        "health": 9,
+        "legal": 9,
+        "social": 7,
+        "branchTags": ["help-seeking", "honesty"],
+        "consequenceText": "Your doctor explains the addiction risk, adjusts your dosage, and helps with a tapering plan. You learn that seeking help early is strength, not weakness. You feel supported and informed."
+      }
+    ]
+  },
+  {
+    "id": "s4",
+    "title": "Team Captain",
+    "text": "You're the team captain of a competitive sports team. A teammate suggests using performance-enhancing drugs to gain an edge. They say \"everyone does it at this level.\" You're good, but this could make you great.",
+    "image": "/images/sports.jpg",
+    "dynamicQuestions": [
+      {
+        "id": "q4_pressure",
+        "prompt": "How much pressure do you feel to win?",
+        "type": "choice",
+        "options": [
+          "Extreme - my scholarship depends on it",
+          "High - we have championship hopes",
+          "Moderate - I want to do well"
+        ]
+      },
+      {
+        "id": "q4_values",
+        "prompt": "How important is integrity to your team identity?",
+        "type": "choice",
+        "options": [
+          "Very - we pride ourselves on it",
+          "Somewhat - it matters but winning is priority",
+          "Not much - winning is all that matters"
+        ]
+      }
+    ],
+    "options": [
+      {
+        "id": "s4o1",
+        "text": "Use performance enhancers to stay competitive",
+        "health": -8,
+        "legal": -9,
+        "social": -7,
+        "branchTags": ["risk-taking", "performance-pressure"],
+        "consequenceText": "You perform better initially. But you live in fear of being caught. Your health suffers—headaches, heart palpitations. When a teammate gets injured from similar use, you face a crisis of conscience."
+      },
+      {
+        "id": "s4o2",
+        "text": "Refuse and set a team standard against it",
+        "health": 8,
+        "legal": 9,
+        "social": 8,
+        "branchTags": ["resilient", "leadership"],
+        "consequenceText": "Your teammate initially scoffs, but you frame it as team integrity. Over time, others respect your stance. You still compete fiercely—and win—without shortcuts. You become a real leader."
+      },
+      {
+        "id": "s4o3",
+        "text": "Report the offer to your coach confidentially",
+        "health": 8,
+        "legal": 9,
+        "social": 6,
+        "branchTags": ["help-seeking", "honesty"],
+        "consequenceText": "Your coach takes it seriously and addresses the team. It's awkward for a bit, but the culture shifts. You and your teammate repair your relationship. Your team chemistry becomes stronger."
+      }
+    ]
+  },
+  {
+    "id": "s5",
+    "title": "Breakup Escape",
+    "text": "Your serious relationship just ended. You're heartbroken, can't sleep, can't focus. A friend offers substances to \"take the edge off and help you forget for a while.\" The pain feels unbearable.",
+    "image": "/images/heartbreak.jpg",
+    "dynamicQuestions": [
+      {
+        "id": "q5_support",
+        "prompt": "Do you have people you can talk to about this?",
+        "type": "choice",
+        "options": [
+          "Yes, close friends and family",
+          "Some people, but I'm holding back",
+          "No, I feel alone"
+        ]
+      },
+      {
+        "id": "q5_coping",
+        "prompt": "What's your usual way of dealing with hard emotions?",
+        "type": "choice",
+        "options": [
+          "I face them head-on",
+          "I distract myself",
+          "I isolate and avoid"
+        ]
+      }
+    ],
+    "options": [
+      {
+        "id": "s5o1",
+        "text": "Use drugs to numb the pain",
+        "health": -9,
+        "legal": -7,
+        "social": -8,
+        "branchTags": ["avoidance", "risk-taking"],
+        "consequenceText": "Temporary relief turns into a nightly habit. Weeks pass. You miss classes, isolate further. When the numbness wears off, the grief hits even harder. You realize you've delayed healing and made it worse."
+      },
+      {
+        "id": "s5o2",
+        "text": "Lean on friends and family",
+        "health": 8,
+        "legal": 9,
+        "social": 9,
+        "branchTags": ["help-seeking", "connection"],
+        "consequenceText": "It's vulnerable and hard, but you open up. Friends listen. Your family checks in. Slowly, the pain softens. Months later, you've grown and rediscovered yourself. The breakup becomes a turning point, not a tragedy."
+      },
+      {
+        "id": "s5o3",
+        "text": "Channel emotions into exercise and creative outlets",
+        "health": 9,
+        "legal": 9,
+        "social": 6,
+        "branchTags": ["wellness", "resilient"],
+        "consequenceText": "You start running daily and journaling. The physical activity helps your mood. The journal becomes a conversation with yourself. Within weeks, you feel stronger and clearer than you have in years."
+      }
+    ]
+  },
+  {
+    "id": "s6",
+    "title": "Social Media Dealer",
+    "text": "Scrolling late at night, you see an ad: \"Premium focus blend—shipped discreetly.\" The anonymous profile has decent reviews. You've been curious, and the price is low. It's technically legal but unregulated.",
+    "image": "/images/phone.jpg",
+    "dynamicQuestions": [
+      {
+        "id": "q6_risk",
+        "prompt": "How do you usually respond to online offers?",
+        "type": "choice",
+        "options": [
+          "Very cautiously - I research everything",
+          "Moderately - I weigh pros and cons",
+          "Impulsively - I often take chances"
+        ]
+      },
+      {
+        "id": "q6_health",
+        "prompt": "How aware are you of product safety?",
+        "type": "choice",
+        "options": [
+          "Very - I care about quality",
+          "Somewhat - I trust common options",
+          "Not much - I don't think about it"
+        ]
+      }
+    ],
+    "options": [
+      {
+        "id": "s6o1",
+        "text": "Order it and try it",
+        "health": -7,
+        "legal": -5,
+        "social": -4,
+        "branchTags": ["risk-taking", "impulsive"],
+        "consequenceText": "The package arrives. You use it once and feel sick—headache, nausea, elevated heart rate. You panic about contamination. Turns out it was adulterated. You're okay, but shaken. Trust in online sources evaporates."
+      },
+      {
+        "id": "s6o2",
+        "text": "Ignore the ad and close the app",
+        "health": 8,
+        "legal": 9,
+        "social": 5,
+        "branchTags": ["resilient", "boundary-setting"],
+        "consequenceText": "You realize how much targeted marketing tries to exploit curiosity and loneliness. You feel empowered by the decision not to engage. You adjust your social media use and feel clearer."
+      },
+      {
+        "id": "s6o3",
+        "text": "Research the product and its legality",
+        "health": 6,
+        "legal": 7,
+        "social": 5,
+        "branchTags": ["curiosity", "cautious"],
+        "consequenceText": "You dig deeper and find concerning reports of contamination and false advertising. The research alone convinces you it's not worth the risk. You learn critical thinking through caution, not harm."
+      }
+    ]
+  },
+  {
+    "id": "s7",
+    "title": "Helping a Friend",
+    "text": "You find your close friend unresponsive after using drugs. Their breathing is shallow. You know naloxone (Narcan) exists, but using it feels like escalating the situation. What do you do in the next 60 seconds?",
+    "image": "/images/overdose.jpg",
+    "dynamicQuestions": [
+      {
+        "id": "q7_training",
+        "prompt": "Have you ever been trained in first aid or overdose response?",
+        "type": "choice",
+        "options": [
+          "Yes, I know what to do",
+          "A little - I've heard about it",
+          "No, I'm not trained"
+        ]
+      },
+      {
+        "id": "q7_fear",
+        "prompt": "What's your biggest concern right now?",
+        "type": "choice",
+        "options": [
+          "Getting them help safely",
+          "Legal consequences for them",
+          "What others will think"
+        ]
+      }
+    ],
+    "options": [
+      {
+        "id": "s7o1",
+        "text": "Call 911 immediately without hesitation",
+        "health": 10,
+        "legal": 9,
+        "social": 8,
+        "branchTags": ["help-seeking", "courage"],
+        "consequenceText": "Paramedics arrive in minutes. Your friend is revived. They're angry at first, but alive. Later, they thank you. They enter recovery and you support them. You learn that saving a life matters more than judgment."
+      },
+      {
+        "id": "s7o2",
+        "text": "Try to handle it yourself without authorities",
+        "health": 2,
+        "legal": -9,
+        "social": -8,
+        "branchTags": ["avoidance", "guilt"],
+        "consequenceText": "Your friend doesn't recover. You panic. By the time you finally call 911, it's too late. The guilt haunts you for years. You learn the hardest way that pride and fear can be fatal."
+      },
+      {
+        "id": "s7o3",
+        "text": "Use Narcan if available, then call 911",
+        "health": 10,
+        "legal": 9,
+        "social": 8,
+        "branchTags": ["help-seeking", "action"],
+        "consequenceText": "Your quick thinking with Narcan brings your friend back. 911 arrives to ensure they're stable. You're shaken but proud. Your friend's recovery journey begins, and your friendship deepens through this crisis."
+      }
+    ]
+  },
+  {
+    "id": "s8",
+    "title": "Rehabilitation Path",
+    "text": "You've been using regularly for months. You can feel the dependence. A treatment center reached out through a referral. Your family is concerned. You have a choice: face it now or keep going and hope it resolves on its own.",
+    "image": "/images/rehab.jpg",
+    "dynamicQuestions": [
+      {
+        "id": "q8_denial",
+        "prompt": "How ready do you feel to face this problem?",
+        "type": "choice",
+        "options": [
+          "I'm ready - I want help",
+          "I'm scared but willing",
+          "I'm not ready - maybe later"
+        ]
+      },
+      {
+        "id": "q8_support",
+        "prompt": "How supportive is your family?",
+        "type": "choice",
+        "options": [
+          "Very supportive - they'll help",
+          "Mixed - some support, some judgment",
+          "Not supportive - I feel alone"
+        ]
+      }
+    ],
+    "options": [
+      {
+        "id": "s8o1",
+        "text": "Deny there's a problem and continue using",
+        "health": -9,
+        "legal": -8,
+        "social": -9,
+        "branchTags": ["denial", "avoidance"],
+        "consequenceText": "Months pass. Your use escalates. You lose your job, damage relationships, face legal charges. You hit rock bottom hard. The eventual recovery takes years of work and costs relationships you'll never get back."
+      },
+      {
+        "id": "s8o2",
+        "text": "Enter treatment and commit to recovery",
+        "health": 9,
+        "legal": 8,
+        "social": 8,
+        "branchTags": ["help-seeking", "courage"],
+        "consequenceText": "Treatment is hard—you face your trauma and pain. But with support, you learn coping skills. Months later, you're rebuilding. Your relationships heal. You discover parts of yourself you thought were gone."
+      },
+      {
+        "id": "s8o3",
+        "text": "Try to quit on your own without formal help",
+        "health": 5,
+        "legal": 6,
+        "social": 4,
+        "branchTags": ["resilient", "cautious"],
+        "consequenceText": "Withdrawal is brutal. You struggle alone. After a week, you relapse. This cycle repeats. Eventually, you reconsider professional help. You learn that reaching out isn't weakness—it's wisdom."
+      }
+    ]
+  },
+  {
+    "id": "s9",
+    "title": "Mentor Moment",
+    "text": "A younger student you admire asks you directly: \"Have you ever used drugs? How do you handle pressure without them?\" You sense they're considering it. How you answer matters.",
+    "image": "/images/mentor.jpg",
+    "dynamicQuestions": [
+      {
+        "id": "q9_honesty",
+        "prompt": "How honest are you comfortable being?",
+        "type": "choice",
+        "options": [
+          "Very - I'll share my real experience",
+          "Somewhat - I'll be authentic but careful",
+          "Minimal - I'll keep it general"
+        ]
+      },
+      {
+        "id": "q9_pressure",
+        "prompt": "Do you feel pressure to seem cool or experienced?",
+        "type": "choice",
+        "options": [
+          "Yes, definitely",
+          "A little",
+          "No, I'm comfortable with who I am"
+        ]
+      }
+    ],
+    "options": [
+      {
+        "id": "s9o1",
+        "text": "Downplay risks and share \"everyone uses sometimes\"",
+        "health": -6,
+        "legal": -5,
+        "social": -4,
+        "branchTags": ["influence-negative", "avoidance"],
+        "consequenceText": "The student tries drugs based partly on your words. They struggle. Months later, they tell you they wish you'd been honest. The guilt becomes part of you, and you realize influence carries weight."
+      },
+      {
+        "id": "s9o2",
+        "text": "Be honest about your struggles and recovery",
+        "health": 9,
+        "legal": 9,
+        "social": 9,
+        "branchTags": ["help-seeking", "honesty"],
+        "consequenceText": "Your vulnerability creates trust. You share what helped you—therapy, exercise, real talk. The student feels less alone and chooses not to use. Years later, they tell you your honesty changed their path."
+      },
+      {
+        "id": "s9o3",
+        "text": "Redirect them to counselors and resources",
+        "health": 8,
+        "legal": 9,
+        "social": 8,
+        "branchTags": ["help-seeking", "boundary-setting"],
+        "consequenceText": "You validate their feelings, share you're not the right person to advise them, and connect them with professionals. They respect your honesty and boundaries. They get better help than you alone could provide."
+      }
+    ]
+  },
+  {
+    "id": "s10",
+    "title": "Second Chance",
+    "text": "Six months into recovery, you're doing well. But an old friend reaches out—they're using, struggling, asking if you want to \"hang out like old times.\" Your sobriety feels solid but untested by temptation.",
+    "image": "/images/recovery.jpg",
+    "dynamicQuestions": [
+      {
+        "id": "q10_confidence",
+        "prompt": "How confident are you in your recovery?",
+        "type": "choice",
+        "options": [
+          "Very confident - I've come far",
+          "Mostly confident - some days are hard",
+          "Unsure - temptation still feels close"
+        ]
+      },
+      {
+        "id": "q10_support",
+        "prompt": "Do you have a support network to lean on?",
+        "type": "choice",
+        "options": [
+          "Yes, strong support",
+          "Some support but could be stronger",
+          "Not really - I'm isolated"
+        ]
+      }
+    ],
+    "options": [
+      {
+        "id": "s10o1",
+        "text": "Meet them and try to stay clean around old habits",
+        "health": 3,
+        "legal": 3,
+        "social": 2,
+        "branchTags": ["risk-taking", "avoidance"],
+        "consequenceText": "You meet them. The environment, the music, the old friends—it triggers hard. You use. Shame floods you. But you reach out for help that night. You relapse but don't give up entirely. Recovery continues, messier but real."
+      },
+      {
+        "id": "s10o2",
+        "text": "Decline kindly and set a boundary",
+        "health": 9,
+        "legal": 9,
+        "social": 6,
+        "branchTags": ["resilient", "boundary-setting"],
+        "consequenceText": "You tell your friend you care about them but can't be around that scene right now. It hurts—you grieve the friendship. But you stay clean. Later, your friend notices your strength and asks for help getting sober too."
+      },
+      {
+        "id": "s10o3",
+        "text": "Invite them to recovery-focused activities instead",
+        "health": 9,
+        "legal": 9,
+        "social": 8,
+        "branchTags": ["help-seeking", "leadership"],
+        "consequenceText": "You tell your friend you're in recovery and invite them to a support group, a workout class, or volunteering. They're skeptical but try it. You both heal together. Your friendship transforms into something meaningful and real."
+      }
+    ]
+  }
+]
